@@ -269,6 +269,10 @@
         <a class="back-to-top" href="#home">Back to top <i class="fas fa-arrow-up" aria-hidden="true"></i></a>
     </footer>
     <script>
+        history.scrollRestoration = "manual";
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+        window.scrollTo(0, 0);
+
         const menuToggle = document.querySelector(".menu-toggle");
         const navigation = document.querySelector(".navigation");
 
